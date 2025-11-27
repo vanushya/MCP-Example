@@ -1,0 +1,21 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/inspector": "^0.17.2",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.0.0",
+    "sqlite": "^4.0.0",
+    "sqlite3": "^5.1.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/sqlite3": "^3.1.11",
+    "tsx": "^4.20.6",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "dev:mcp": "npx tsx src/mcp/server.ts",
+    "build": "tsc",
+    "start": "node dist/mcp/server.js"
+  }
+}
